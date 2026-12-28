@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/App/">
+    <Project Path="App/FmsToBlend.App/FmsToBlend.App.csproj" />
+    <Project Path="App/FmsToBlend.Cli/FmsToBlend.Cli.csproj" />
+    <Project Path="App/FmsToBlend.Core/FmsToBlend.Core.csproj" />
+  </Folder>
+</Solution>

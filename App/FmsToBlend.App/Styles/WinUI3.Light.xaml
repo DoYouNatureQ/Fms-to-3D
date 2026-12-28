@@ -1,0 +1,25 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <Color x:Key="WindowSurfaceColor">#F3F3F3</Color>
+    <SolidColorBrush x:Key="WindowSurfaceBrush" Color="#F3F3F3"/>
+    <SolidColorBrush x:Key="CardBrush" Color="#A8FFFFFF"/>
+    <SolidColorBrush x:Key="CardStrokeBrush" Color="#1A000000"/>
+    <SolidColorBrush x:Key="DividerBrush" Color="#1F000000"/>
+    <SolidColorBrush x:Key="TextPrimaryBrush" Color="#191919"/>
+    <SolidColorBrush x:Key="TextSecondaryBrush" Color="#C7000000"/>
+    <SolidColorBrush x:Key="AccentBrush" Color="#0067C0"/>
+    <SolidColorBrush x:Key="OnAccentBrush" Color="#FFFFFF"/>
+    <SolidColorBrush x:Key="SegHoverBrush" Color="#0F000000"/>
+    <SolidColorBrush x:Key="InputBrush" Color="#66FFFFFF"/>
+    <SolidColorBrush x:Key="InputHoverBrush" Color="#99FFFFFF"/>
+    <SolidColorBrush x:Key="InputStrokeBrush" Color="#1A000000"/>
+    <SolidColorBrush x:Key="ChevronBrush" Color="#66000000"/>
+    <SolidColorBrush x:Key="SwitchBorderBrush" Color="#6E000000"/>
+    <SolidColorBrush x:Key="SwitchThumbBrush" Color="#1A1A1A"/>
+    <SolidColorBrush x:Key="SwitchThumbOnBrush" Color="#FFFFFF"/>
+    <SolidColorBrush x:Key="SwitchBorderHoverBrush" Color="#99000000"/>
+    <SolidColorBrush x:Key="SwitchThumbHoverBrush" Color="#333333"/>
+    <SolidColorBrush x:Key="ScrollThumbBrush" Color="#59000000"/>
+
+</ResourceDictionary>

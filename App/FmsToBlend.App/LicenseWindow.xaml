@@ -1,0 +1,85 @@
+<Window x:Class="FmsToBlend.App.LicenseWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="版权信息"
+        Width="580"
+        SizeToContent="Height"
+        MaxHeight="760"
+        WindowStartupLocation="CenterOwner"
+        WindowStyle="SingleBorderWindow"
+        ResizeMode="NoResize"
+        ShowInTaskbar="False"
+        Background="{DynamicResource WindowSurfaceBrush}"
+        Foreground="{DynamicResource TextPrimaryBrush}"
+        FontFamily="{StaticResource AppFontFamily}">
+    <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+        <Grid Margin="24,18,24,18">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+
+            <StackPanel Grid.Row="0">
+                <TextBlock Text="版权信息" FontSize="20" FontWeight="SemiBold"/>
+                <TextBlock x:Name="Subtitle" FontSize="12.5" Margin="0,4,0,0" TextWrapping="Wrap"
+                           Foreground="{DynamicResource TextSecondaryBrush}"/>
+            </StackPanel>
+
+            <Border Grid.Row="1" Margin="0,16,0,0" CornerRadius="8" BorderThickness="1" Padding="16,4"
+                    Background="{DynamicResource CardBrush}" BorderBrush="{DynamicResource CardStrokeBrush}">
+                <StackPanel>
+                    <StackPanel Margin="0,10">
+                        <TextBlock Text="Fms to 3D" FontSize="14" FontWeight="Medium"/>
+                        <TextBlock FontSize="11.5" Margin="0,3,0,0" TextWrapping="Wrap"
+                                   Foreground="{DynamicResource TextSecondaryBrush}">
+                            <Run Text="Copyright © 2026 自然卷（NatureQ）"/><LineBreak/>
+                            <Run Text="MIT License"/>
+                        </TextBlock>
+                    </StackPanel>
+                    <Border Height="1" Margin="0,2" Background="{DynamicResource DividerBrush}"/>
+                    <StackPanel Margin="0,10">
+                        <TextBlock Text="HarmonyOS Sans SC" FontSize="14" FontWeight="Medium"/>
+                        <TextBlock Text="本应用界面使用 HarmonyOS Sans SC 字体。" FontSize="11.5"
+                                   Margin="0,3,0,0" TextWrapping="Wrap"
+                                   Foreground="{DynamicResource TextSecondaryBrush}"/>
+                    </StackPanel>
+                    <Border Height="1" Margin="0,2" Background="{DynamicResource DividerBrush}"/>
+                    <TextBlock FontSize="11.5" Margin="0,10" TextWrapping="Wrap"
+                               Foreground="{DynamicResource TextSecondaryBrush}">
+                        <Run Text="如需分发本应用，请保留 MIT 许可协议全文；"/>
+                        <LineBreak/>
+                        <Run Text="字体文件需遵循其原始许可协议。"/>
+                    </TextBlock>
+                </StackPanel>
+            </Border>
+
+            <Grid Grid.Row="2" Margin="0,14,0,0">
+                <TextBlock FontSize="12.5" Margin="17,0,0,0">
+                    <Hyperlink x:Name="AgreementToggle" Click="AgreementToggle_Click" TextDecorations="{x:Null}"/>
+                </TextBlock>
+                <TextBlock HorizontalAlignment="Right" FontSize="12.5" Margin="0,0,17,0">
+                    <Hyperlink NavigateUri="https://gitcode.com/openharmony/global_system_resources/blob/master/LICENSE_Fonts"
+                               RequestNavigate="OnRequestNavigate" TextDecorations="{x:Null}"
+                               ToolTip="https://gitcode.com/openharmony/global_system_resources/blob/master/LICENSE_Fonts">
+                        <Run Text="字体官方许可"/>
+                    </Hyperlink>
+                </TextBlock>
+            </Grid>
+
+            <Border x:Name="TextCard" Grid.Row="3" Margin="0,10,0,0" Height="300" Visibility="Collapsed"
+                    CornerRadius="8" BorderThickness="1" Padding="8,6,4,6"
+                    Background="{DynamicResource CardBrush}" BorderBrush="{DynamicResource CardStrokeBrush}">
+                <TextBox x:Name="AgreementText" IsReadOnly="True" IsTabStop="False"
+                         Height="Auto" BorderThickness="0" Background="Transparent" Padding="4,2,10,2"
+                         TextWrapping="Wrap" VerticalScrollBarVisibility="Auto"
+                         HorizontalScrollBarVisibility="Disabled" FontSize="11.5"/>
+            </Border>
+
+            <Button Grid.Row="4" Content="关闭" Style="{StaticResource AccentButtonStyle}" IsDefault="True"
+                    HorizontalAlignment="Right" Margin="0,14,0,0" Click="OnClose"/>
+        </Grid>
+    </ScrollViewer>
+</Window>
